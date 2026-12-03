@@ -1,12 +1,12 @@
-## Today's Pick: 2026-12-02
+## Today's Pick: 2026-12-03
 
 | # | Repo | Why It Matches You | Stars |
 |---|------|-------------------|-------|
-| 1 | [faif/python-patterns](https://github.com/faif/python-patterns) | Design patterns in Python | ⭐41000 |
-| 2 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | Day-by-day JavaScript | ⭐45000 |
+| 1 | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | Clean code for JS | ⭐93000 |
+| 2 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 12-week ML curriculum by Microsoft | ⭐72000 |
 | 3 | [krahets/hello-algo](https://github.com/krahets/hello-algo) | Algorithms in 11 languages — animated, interactive | ⭐107000 |
-| 4 | [mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools) | Everything database tools | ⭐4000 |
-| 5 | [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Learn how big systems work | ⭐293000 |
+| 4 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Build your own DB, Git, bot, OS | ⭐350000 |
+| 5 | [mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools) | Everything database tools | ⭐4000 |
 
 ## Archive
 
@@ -171,7 +171,9 @@
 
 
 
-| [2026-12-02](records/2026-12-02.md) | python + javascript |
+
+| [2026-12-03](records/2026-12-03.md) | javascript + ai_ml |
+ [2026-12-02](records/2026-12-02.md) | python + javascript |
  [2026-11-30](records/2026-11-30.md) | algorithms + sql |
  [2026-11-29](records/2026-11-29.md) | ai_ml + python |
  [2026-11-28](records/2026-11-28.md) | projects + python |

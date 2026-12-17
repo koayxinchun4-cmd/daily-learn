@@ -1,12 +1,12 @@
-## Today's Pick: 2026-12-16
+## Today's Pick: 2026-12-17
 
 | # | Repo | Why It Matches You | Stars |
 |---|------|-------------------|-------|
 | 1 | [NUKnightLab/sql-murder-mystery](https://github.com/NUKnightLab/sql-murder-mystery) | Learn SQL by solving a crime | ⭐17000 |
-| 2 | [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython) | Python quirks explained — learn what NOT to do | ⭐36000 |
+| 2 | [getify/You-Dont-Know-JS](https://github.com/getify/You-Dont-Know-JS) | Deep JS concepts, free book series | ⭐182000 |
 | 3 | [huggingface/transformers](https://github.com/huggingface/transformers) | All state-of-the-art models | ⭐145000 |
-| 4 | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | Clean code for JS | ⭐93000 |
-| 5 | [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | Master the terminal in one page | ⭐155000 |
+| 4 | [krahets/hello-algo](https://github.com/krahets/hello-algo) | Algorithms in 11 languages — animated, interactive | ⭐107000 |
+| 5 | [codecrafters-io/build-your-own-x](https://github.com/codecrafters-io/build-your-own-x) | Build your own DB, Git, bot, OS | ⭐350000 |
 
 ## Archive
 
@@ -185,7 +185,9 @@
 
 
 
-| [2026-12-16](records/2026-12-16.md) | sql + python |
+
+| [2026-12-17](records/2026-12-17.md) | sql + javascript |
+ [2026-12-16](records/2026-12-16.md) | sql + python |
  [2026-12-16](records/2026-12-16.md) | sql + python |
  [2026-12-15](records/2026-12-15.md) | ai_ml + javascript |
  [2026-12-14](records/2026-12-14.md) | sql + ai_ml |

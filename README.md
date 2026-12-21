@@ -1,11 +1,11 @@
-## Today's Pick: 2026-12-20
+## Today's Pick: 2026-12-21
 
 | # | Repo | Why It Matches You | Stars |
 |---|------|-------------------|-------|
-| 1 | [ryanmcdermott/clean-code-javascript](https://github.com/ryanmcdermott/clean-code-javascript) | Clean code for JS | ⭐93000 |
-| 2 | [mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools) | Everything database tools | ⭐4000 |
-| 3 | [faif/python-patterns](https://github.com/faif/python-patterns) | Design patterns in Python | ⭐41000 |
-| 4 | [jlevy/the-art-of-command-line](https://github.com/jlevy/the-art-of-command-line) | Master the terminal in one page | ⭐155000 |
+| 1 | [mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools) | Everything database tools | ⭐4000 |
+| 2 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | Day-by-day JavaScript | ⭐45000 |
+| 3 | [realpython/python-guide](https://github.com/realpython/python-guide) | Best practices, packaging, deployment | ⭐28000 |
+| 4 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Largest free programming book collection | ⭐355000 |
 | 5 | [huggingface/transformers](https://github.com/huggingface/transformers) | All state-of-the-art models | ⭐145000 |
 
 ## Archive
@@ -189,7 +189,9 @@
 
 
 
-| [2026-12-20](records/2026-12-20.md) | javascript + sql |
+
+| [2026-12-21](records/2026-12-21.md) | sql + javascript |
+ [2026-12-20](records/2026-12-20.md) | javascript + sql |
  [2026-12-19](records/2026-12-19.md) | javascript + python |
  [2026-12-18](records/2026-12-18.md) | sql + python |
  [2026-12-17](records/2026-12-17.md) | sql + javascript |

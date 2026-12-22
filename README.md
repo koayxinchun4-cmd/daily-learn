@@ -1,12 +1,12 @@
-## Today's Pick: 2026-12-21
+## Today's Pick: 2026-12-22
 
 | # | Repo | Why It Matches You | Stars |
 |---|------|-------------------|-------|
 | 1 | [mgramin/awesome-db-tools](https://github.com/mgramin/awesome-db-tools) | Everything database tools | ⭐4000 |
-| 2 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | Day-by-day JavaScript | ⭐45000 |
-| 3 | [realpython/python-guide](https://github.com/realpython/python-guide) | Best practices, packaging, deployment | ⭐28000 |
-| 4 | [EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) | Largest free programming book collection | ⭐355000 |
-| 5 | [huggingface/transformers](https://github.com/huggingface/transformers) | All state-of-the-art models | ⭐145000 |
+| 2 | [realpython/python-guide](https://github.com/realpython/python-guide) | Best practices, packaging, deployment | ⭐28000 |
+| 3 | [public-apis/public-apis](https://github.com/public-apis/public-apis) | Free APIs for your next bot | ⭐337000 |
+| 4 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | Day-by-day JavaScript | ⭐45000 |
+| 5 | [florinpop17/app-ideas](https://github.com/florinpop17/app-ideas) | Tiered project ideas beginner→advanced | ⭐82000 |
 
 ## Archive
 
@@ -190,7 +190,9 @@
 
 
 
-| [2026-12-21](records/2026-12-21.md) | sql + javascript |
+
+| [2026-12-22](records/2026-12-22.md) | sql + python |
+ [2026-12-21](records/2026-12-21.md) | sql + javascript |
  [2026-12-20](records/2026-12-20.md) | javascript + sql |
  [2026-12-19](records/2026-12-19.md) | javascript + python |
  [2026-12-18](records/2026-12-18.md) | sql + python |

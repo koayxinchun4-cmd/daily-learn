@@ -1,12 +1,12 @@
-## Today's Pick: 2026-12-25
+## Today's Pick: 2026-12-26
 
 | # | Repo | Why It Matches You | Stars |
 |---|------|-------------------|-------|
-| 1 | [trekhleb/javascript-algorithms](https://github.com/trekhleb/javascript-algorithms) | Algorithms in JS with explanations | ⭐191000 |
-| 2 | [leonardomso/33-js-concepts](https://github.com/leonardomso/33-js-concepts) | 33 core concepts every JS dev needs | ⭐65000 |
+| 1 | [realpython/python-guide](https://github.com/realpython/python-guide) | Best practices, packaging, deployment | ⭐28000 |
+| 2 | [Asabeneh/30-Days-Of-JavaScript](https://github.com/Asabeneh/30-Days-Of-JavaScript) | Day-by-day JavaScript | ⭐45000 |
 | 3 | [kamranahmedse/developer-roadmap](https://github.com/kamranahmedse/developer-roadmap) | Interactive roadmap for every path | ⭐312000 |
-| 4 | [satwikkansal/wtfpython](https://github.com/satwikkansal/wtfpython) | Python quirks explained — learn what NOT to do | ⭐36000 |
-| 5 | [microsoft/ML-For-Beginners](https://github.com/microsoft/ML-For-Beginners) | 12-week ML curriculum by Microsoft | ⭐72000 |
+| 4 | [huggingface/transformers](https://github.com/huggingface/transformers) | All state-of-the-art models | ⭐145000 |
+| 5 | [TheAlgorithms/Python](https://github.com/TheAlgorithms/Python) | Every algorithm implemented in Python | ⭐201000 |
 
 ## Archive
 
@@ -194,7 +194,9 @@
 
 
 
-| [2026-12-25](records/2026-12-25.md) | algorithms + javascript |
+
+| [2026-12-26](records/2026-12-26.md) | python + javascript |
+ [2026-12-25](records/2026-12-25.md) | algorithms + javascript |
  [2026-12-24](records/2026-12-24.md) | projects + javascript |
  [2026-12-23](records/2026-12-23.md) | python + sql |
  [2026-12-22](records/2026-12-22.md) | sql + python |
